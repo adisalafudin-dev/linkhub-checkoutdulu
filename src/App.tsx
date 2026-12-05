@@ -172,11 +172,13 @@ export default function App() {
           </a>
 
           <a
-          href={https://yapp.ink/adisalafudin}>
-
-          <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            {PROFILE.bio}
-          </p>
+            href="https://yapp.ink/adisalafudin"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground transition-colors hover:text-foreground"
+          >
+            <p>{PROFILE.bio}</p>
+          </a>
         </header>
 
         {/* Search */}
