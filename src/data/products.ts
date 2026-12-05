@@ -5,6 +5,7 @@ import type { Product } from "@/types/product";
    - id       : mengikuti row_id dari daftar produk
    - price    : angka (rupiah), kategori badge & tab otomatis dari harga
                 (untuk rentang harga, digunakan harga terendah)
+   - category : opsional (otomatis fallback ke "Lainnya" jika kosong)
    - image    : URL gambar produk
    - shopeeUrl: link affiliate Shopee kamu
    ============================================================ */
@@ -13,6 +14,7 @@ export const PRODUCTS: Product[] = [
     id: 101,
     name: "Kapal Api Super, 10Pcs",
     price: 14450,
+    category: "Kuliner",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mtopkv9b8ykmd2@resize_w450_nl.webp",
     shopeeUrl: "https://s.shopee.co.id/3LSALz7WgN",
@@ -21,6 +23,7 @@ export const PRODUCTS: Product[] = [
     id: 102,
     name: "TERMURAH PAYUNG MAGIC 3D LIPAT",
     price: 25000,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7ra0s-mck739czxprsfd@resize_w450_nl.webp",
     shopeeUrl: "https://s.shopee.co.id/1gJwfL96Ox",
@@ -29,6 +32,7 @@ export const PRODUCTS: Product[] = [
     id: 103,
     name: "NICEFUSE Smartwatch S12&11 PRO MAX",
     price: 128000,
+    category: "Gadget",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-822wr-mphr7wijqd4waf@resize_w450_nl.webp",
     shopeeUrl: "https://s.shopee.co.id/7KyJPitlhz",
@@ -37,6 +41,7 @@ export const PRODUCTS: Product[] = [
     id: 104,
     name: "LOUIS ARTHUR Tumbler Stainless Steel 304",
     price: 68079,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/sg-11134201-82585-mrv2peqyqi2o31.webp",
     shopeeUrl: "https://s.shopee.co.id/5fq5QdGayE",
@@ -45,6 +50,7 @@ export const PRODUCTS: Product[] = [
     id: 105,
     name: "JAS HUJAN SETELAN PRIA WANITA BY SENWIL BAHAN PVC 0.25",
     price: 41250,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/sg-11134201-23010-f52ia9eh7qmvf0_tn.webp",
     shopeeUrl: "https://s.shopee.co.id/AAIYOtHyi1",
@@ -53,6 +59,7 @@ export const PRODUCTS: Product[] = [
     id: 106,
     name: "JAS HUJAN JUMPSUIT ANAK LAKI-LAKI DAN PEREMPUAN",
     price: 56744,
+    category: "Anak & Hobi",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-82251-mi71dn09f08z22_tn.webp",
     shopeeUrl: "https://s.shopee.co.id/AAIYOwbnof",
@@ -61,6 +68,7 @@ export const PRODUCTS: Product[] = [
     id: 107,
     name: "Hiasan Rak Dinding 1 set hexagonal kayu jati belanda kamar tidur keren aesthetic pajangan ruang tamu menarik",
     price: 48000,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-822wk-mpd972uvn3ez2a@resize_w450_nl.webp",
     shopeeUrl: "https://s.shopee.co.id/AUvZTRhvXc",
@@ -69,6 +77,7 @@ export const PRODUCTS: Product[] = [
     id: 108,
     name: "Standing Mirror Oval Fullbody Kaca 30x120cm",
     price: 121103,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mfdvkf4eyosud1.webp",
     shopeeUrl:
@@ -78,6 +87,7 @@ export const PRODUCTS: Product[] = [
     id: 109,
     name: "Meja Tamu Minimalis Aesthetic",
     price: 120900,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7rasj-m5oau9877m6u7d.webp",
     shopeeUrl:
@@ -87,6 +97,7 @@ export const PRODUCTS: Product[] = [
     id: 110,
     name: "Meja TV Gantung Minimalis Aesthetic",
     price: 394000,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mqkump2xfcwccd@resize_w450_nl.webp",
     shopeeUrl:
@@ -96,6 +107,7 @@ export const PRODUCTS: Product[] = [
     id: 111,
     name: "Stool Bulat Ottoman Salur Jaha Furniture",
     price: 450000,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-822wq-mojdlapur11cce@resize_w450_nl.webp",
     shopeeUrl:
@@ -105,6 +117,7 @@ export const PRODUCTS: Product[] = [
     id: 112,
     name: "SHELV Rak Dinding Minimalis (1 Set Isi 3)",
     price: 50250,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztd-msp7gbk8pzifd6@resize_w450_nl.webp",
     shopeeUrl:
@@ -114,6 +127,7 @@ export const PRODUCTS: Product[] = [
     id: 113,
     name: "Aescrafy Cermin Dinding Frame Bulat",
     price: 156950,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-8224r-mi5x7q02bsoxbe@resize_w450_nl.webp",
     shopeeUrl:
@@ -123,6 +137,7 @@ export const PRODUCTS: Product[] = [
     id: 114,
     name: "Lampu Meja LED Aesthetic Korea (USB)",
     price: 22850,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7r98x-lw2atr7403gtd4@resize_w450_nl.webp",
     shopeeUrl:
@@ -132,6 +147,7 @@ export const PRODUCTS: Product[] = [
     id: 115,
     name: "Gorden Jendela Minimalis Blackout",
     price: 91000,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztj-mu5oypaj52pzfc@resize_w450_nl.webp",
     shopeeUrl:
@@ -141,6 +157,7 @@ export const PRODUCTS: Product[] = [
     id: 116,
     name: "JIQILE Mainan Anak Mobil Dinosaurus (Free 6/12 Mobil)",
     price: 153000,
+    category: "Anak & Hobi",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7rbk1-m96r9q2spo9907@resize_w450_nl.webp",
     shopeeUrl:
@@ -150,6 +167,7 @@ export const PRODUCTS: Product[] = [
     id: 117,
     name: "Mini Football Board Game (Meja Sepak Bola Anak)",
     price: 129000,
+    category: "Anak & Hobi",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-82250-mftpdj49k559d0@resize_w450_nl.webp",
     shopeeUrl:
@@ -159,6 +177,7 @@ export const PRODUCTS: Product[] = [
     id: 118,
     name: "Topi Rimba Katun Ripstop Born To Camp",
     price: 35000,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7r992-lzt6phokrqcg4b.webp",
     shopeeUrl:
@@ -168,6 +187,7 @@ export const PRODUCTS: Product[] = [
     id: 119,
     name: "MeetBabe Squishy Dumpling Bakpao 5.5cm Blind Box",
     price: 34800,
+    category: "Anak & Hobi",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztp-mv00am9elw5l8c@resize_w450_nl.webp",
     shopeeUrl:
@@ -177,6 +197,7 @@ export const PRODUCTS: Product[] = [
     id: 120,
     name: "TOYBEBE Nailong Helm Mini LED Pajangan Motor",
     price: 19200,
+    category: "Otomotif",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7rbk0-ma3n5pmd9q9f6f.webp",
     shopeeUrl:
@@ -186,6 +207,7 @@ export const PRODUCTS: Product[] = [
     id: 121,
     name: "UBY Tas Selempang Wanita Croco Rossa",
     price: 36900,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-822wn-mnz7x9e28dfseb.webp",
     shopeeUrl:
@@ -195,6 +217,7 @@ export const PRODUCTS: Product[] = [
     id: 122,
     name: "FAITH FOOTWEAR Sepatu Bola Junior Spider White Pink",
     price: 127050,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-8224u-mhk4ovb8xqf5b1@resize_w450_nl.webp",
     shopeeUrl:
@@ -204,6 +227,7 @@ export const PRODUCTS: Product[] = [
     id: 123,
     name: "BIOAQUA SymWhite 377 Skincare Set Lengkap (BPOM)",
     price: 91900,
+    category: "Skincare",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7ra0u-mb7sd94cz9t79c@resize_w450_nl.webp",
     shopeeUrl:
@@ -213,6 +237,7 @@ export const PRODUCTS: Product[] = [
     id: 124,
     name: "BRENVIX Paket 3 Pcs Kaos Olahraga Dry Fit (S–5XL)",
     price: 114900,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztq-mtubu0osvo5f8b@resize_w450_nl.webp",
     shopeeUrl:
@@ -222,6 +247,7 @@ export const PRODUCTS: Product[] = [
     id: 125,
     name: "ASADTSU Jas Hujan Setelan Dewasa Muat Ransel",
     price: 253500,
+    category: "Fashion",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-7rbkc-m9e3qj9kjmsd33.webp",
     shopeeUrl:
@@ -231,6 +257,7 @@ export const PRODUCTS: Product[] = [
     id: 126,
     name: "EVO Motor Injector Cleaner",
     price: 35500,
+    category: "Otomotif",
     image:
       "https://down-id.img.susercontent.com/file/id-11134207-81ztc-mr1cg000qosia6@resize_w450_nl.webp",
     shopeeUrl:
@@ -240,6 +267,7 @@ export const PRODUCTS: Product[] = [
     id: 127,
     name: "JOODUTP Filter Kran Air Kain (Isi 10 Pcs)",
     price: 9300,
+    category: "Rumah Tangga",
     image:
       "https://down-id.img.susercontent.com/file/sg-11134201-823oo-mp09zkecok5r7d@resize_w450_nl.webp",
     shopeeUrl:
