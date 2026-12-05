@@ -22,73 +22,8 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-
-/* ============================================================
-   DATA PRODUK — EDIT DI SINI
-   - price    : angka (rupiah), kategori badge & tab otomatis dari harga
-   - image    : URL gambar produk (ganti dengan gambar asli)
-   - shopeeUrl: link affiliate Shopee kamu
-   ============================================================ */
-type Product = {
-  id: number;
-  name: string;
-  price: number;
-  image: string;
-  shopeeUrl: string;
-};
-
-const PRODUCTS: Product[] = [
-  {
-    id: 1,
-    name: "Kapal Api Super, 10Pcs",
-    price: 14450,
-    image:
-      "https://down-id.img.susercontent.com/file/id-11134207-81ztg-mtopkv9b8ykmd2@resize_w450_nl.webp",
-    shopeeUrl: "https://s.shopee.co.id/3LSALz7WgN",
-  },
-
-  {
-    id: 2,
-    name: "TERMURAH PAYUNG MAGIC 3D LIPAT",
-    price: 25000,
-    image:
-      "https://down-id.img.susercontent.com/file/id-11134207-7ra0s-mck739czxprsfd@resize_w450_nl.webp",
-    shopeeUrl: "https://s.shopee.co.id/1gJwfL96Ox",
-  },
-  {
-    id: 3,
-    name: "NICEFUSE Smartwatch S12&11 PRO MAX",
-    price: 128000,
-    image:
-      "https://down-id.img.susercontent.com/file/id-11134207-822wr-mphr7wijqd4waf@resize_w450_nl.webp",
-    shopeeUrl: "https://s.shopee.co.id/7KyJPitlhz",
-  },
-  {
-    id: 4,
-    name: "LOUIS ARTHUR Tumbler Stainless Steel 304",
-    price: 68079,
-    image:
-      "https://down-id.img.susercontent.com/file/sg-11134201-82585-mrv2peqyqi2o31.webp",
-    shopeeUrl: "https://s.shopee.co.id/5fq5QdGayE",
-  },
-  {
-    id: 5,
-    name: "JAS HUJAN SETELAN PRIA WANITA BY SENWIL BAHAN PVC 0.25",
-    price: 41250,
-    image:
-      "https://down-id.img.susercontent.com/file/sg-11134201-23010-f52ia9eh7qmvf0_tn.webp",
-    shopeeUrl: "https://s.shopee.co.id/AAIYOtHyi1",
-  },
-
-  {
-    id: 6,
-    name: "JAS HUJAN JUMPSUIT ANAK LAKI-LAKI DAN PEREMPUAN ",
-    price: 56744,
-    image:
-      "https://down-id.img.susercontent.com/file/id-11134207-82251-mi71dn09f08z22_tn.webp",
-    shopeeUrl: "https://s.shopee.co.id/AAIYOwbnof",
-  },
-];
+import { PRODUCTS } from "@/data/products";
+import type { Product } from "@/types/product";
 
 /* ============================================================
    PROFIL
@@ -235,6 +170,9 @@ export default function App() {
               {PROFILE.username}
             </Badge>
           </a>
+
+          <a
+          href={https://yapp.ink/adisalafudin}>
 
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
             {PROFILE.bio}
