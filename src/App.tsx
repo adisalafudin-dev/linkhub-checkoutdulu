@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowUp,
+  ArrowUpRight,
   CheckCircle2,
   Heart,
   PackageSearch,
@@ -10,7 +11,6 @@ import {
   X,
 } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ProductCard } from "@/components/ProductCard";
@@ -32,9 +32,10 @@ import type { ProductCategory } from "@/types/product";
 const PROFILE = {
   name: "checkoutdulu",
   username: "@checkoutaja_dulu",
-  bio: "Racun Shopee worth it per budget 🛒 | Rekomendasi di bawah 20rb, 50rb, & 200rb",
+  bio: "Racun Shopee worth it per budget · Rekomendasi di bawah 20rb, 50rb, & 200rb",
   avatar: "/logo_checkoutdulu.png",
   threadsUrl: "https://www.threads.com/@checkoutdulu__",
+  bioUrl: "https://yapp.ink/adisalafudin",
 };
 
 const WISHLIST_STORAGE_KEY = "checkoutdulu:wishlist:v1";
@@ -146,7 +147,9 @@ export default function App() {
         document.execCommand("copy");
         document.body.removeChild(ta);
       }
-      showToast(`Link "${name.slice(0, 28)}${name.length > 28 ? "…" : ""}" tersalin!`);
+      showToast(
+        `Link "${name.slice(0, 28)}${name.length > 28 ? "…" : ""}" tersalin!`,
+      );
     },
     [showToast],
   );
@@ -186,119 +189,105 @@ export default function App() {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-orange-50 via-orange-50/40 to-background">
-      <div className="mx-auto w-full max-w-md px-4 pb-20 pt-8 md:max-w-2xl">
-        {/* Header Profil */}
-        <header className="flex flex-col items-center text-center">
-          <Avatar className="h-20 w-20 border-4 border-white shadow-md sm:h-24 sm:w-24">
-            <AvatarImage src={PROFILE.avatar} alt={PROFILE.name} />
-            <AvatarFallback className="bg-orange-100 text-xl font-bold text-orange-700">
-              CD
-            </AvatarFallback>
-          </Avatar>
+    <div className="min-h-screen bg-background text-ink">
+      {/* Header Profil */}
+      <header className="mx-auto flex w-full max-w-5xl flex-col items-center px-4 pb-5 pt-7 text-center sm:px-6 sm:pt-9">
+        <Avatar className="h-20 w-20 border-2 border-border-warm bg-surface shadow-[0_6px_18px_-10px_rgba(28,25,23,0.22)] sm:h-24 sm:w-24">
+          <AvatarImage src={PROFILE.avatar} alt={PROFILE.name} />
+          <AvatarFallback className="bg-brand-soft text-xl font-bold text-brand-soft-foreground">
+            CD
+          </AvatarFallback>
+        </Avatar>
 
-          <h1 className="mt-3 text-xl font-bold tracking-tight text-neutral-900 sm:text-2xl">
-            {PROFILE.name}
-          </h1>
+        <h1 className="mt-3.5 text-2xl font-bold tracking-[-0.025em] text-ink sm:text-[1.75rem]">
+          {PROFILE.name}
+        </h1>
 
-          <a
-            href={PROFILE.threadsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-1.5 inline-flex min-h-[36px] items-center"
-          >
-            <Badge
-              variant="secondary"
-              className="cursor-pointer rounded-full bg-white/90 px-3 py-1 text-xs font-medium shadow-xs ring-1 ring-orange-100 hover:bg-white"
-            >
-              {PROFILE.username}
-            </Badge>
-          </a>
-
-          <a
-            href="https://yapp.ink/adisalafudin"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-2.5 max-w-xs text-xs leading-relaxed text-muted-foreground transition-colors hover:text-foreground sm:text-sm"
-          >
-            <p>{PROFILE.bio}</p>
-          </a>
-        </header>
-
-        {/* Sticky Search & Filter Bar */}
-        <section
-          aria-label="Pencarian dan filter produk"
-          className="sticky top-0 z-30 -mx-4 mt-5 space-y-2.5 border-b border-orange-100/80 bg-orange-50/90 px-4 py-3 backdrop-blur-md"
+        <a
+          href={PROFILE.threadsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-1.5 inline-flex min-h-[36px] items-center gap-1 rounded-full border border-border-warm bg-surface px-3.5 py-1 text-xs font-medium text-ink transition-colors hover:border-brand/40 hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
         >
-          {/* Search Input */}
-          <div className="relative">
-            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-            <Input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Cari nama atau #nomor produk (misal: #102)..."
-              className="h-11 rounded-full border-orange-200/80 bg-white pl-10 pr-10 text-sm shadow-xs focus-visible:ring-orange-400"
-              aria-label="Cari produk"
-            />
-            {query && (
-              <button
-                type="button"
-                onClick={() => setQuery("")}
-                aria-label="Hapus pencarian"
-                className="absolute right-1 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full text-muted-foreground hover:text-foreground"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            )}
-          </div>
+          <span>{PROFILE.username}</span>
+          <ArrowUpRight className="h-3.5 w-3.5 text-ink-muted" aria-hidden="true" />
+        </a>
 
-          {/* Budget Pills + Wishlist */}
-          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
-            {BUDGET_OPTIONS.map((option) => {
-              const active = budgetFilter === option.value;
-              return (
+        <a
+          href={PROFILE.bioUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2.5 max-w-md rounded-lg px-2 py-0.5 text-xs leading-relaxed text-ink-muted underline decoration-border-warm underline-offset-4 transition-colors hover:text-ink hover:decoration-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand sm:text-sm"
+        >
+          {PROFILE.bio}
+        </a>
+      </header>
+
+      {/* Full-bleed Sticky Search & Filter Bar */}
+      <section
+        aria-label="Pencarian dan filter produk"
+        className="sticky top-0 z-30 w-full border-y border-border-warm bg-background/95 backdrop-blur-md"
+      >
+        <div className="mx-auto w-full max-w-5xl space-y-2.5 px-4 py-3 sm:px-6">
+          {/* Row 1: Search Input + Pinned Wishlist Button */}
+          <div className="flex items-center gap-2">
+            <div className="relative flex-1">
+              <Search
+                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-muted"
+                aria-hidden="true"
+              />
+              <Input
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Cari produk atau #102..."
+                className="h-11 rounded-xl border-border-warm bg-surface pl-10 pr-10 text-sm text-ink placeholder:text-ink-muted/80 shadow-none focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand/25"
+                aria-label="Cari produk"
+              />
+              {query && (
                 <button
-                  key={option.value}
                   type="button"
-                  onClick={() => setBudgetFilter(option.value)}
-                  className={cn(
-                    "inline-flex min-h-[38px] shrink-0 items-center rounded-full px-3.5 text-xs font-semibold transition-all active:scale-95",
-                    active
-                      ? "bg-orange-500 text-white shadow-xs"
-                      : "bg-white text-neutral-700 ring-1 ring-orange-200/70 hover:bg-orange-100/60",
-                  )}
+                  onClick={() => setQuery("")}
+                  aria-label="Hapus pencarian"
+                  className="absolute right-1 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-lg text-ink-muted transition-colors hover:bg-surface-subtle hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                 >
-                  {option.label}
+                  <X className="h-4 w-4" />
                 </button>
-              );
-            })}
+              )}
+            </div>
 
             <button
               type="button"
               onClick={() =>
                 setBudgetFilter((prev) => (prev === "saved" ? "all" : "saved"))
               }
+              aria-pressed={budgetFilter === "saved"}
+              aria-label={
+                savedIds.length > 0
+                  ? `Tersimpan (${savedIds.length} produk)`
+                  : "Tersimpan"
+              }
               className={cn(
-                "inline-flex min-h-[38px] shrink-0 items-center gap-1 rounded-full px-3.5 text-xs font-semibold transition-all active:scale-95",
+                "inline-flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 motion-safe:active:scale-[0.97] sm:px-3.5",
                 budgetFilter === "saved"
-                  ? "bg-rose-500 text-white shadow-xs"
-                  : "bg-white text-neutral-700 ring-1 ring-orange-200/70 hover:bg-rose-50",
+                  ? "border-saved bg-saved text-white"
+                  : "border-border-warm bg-surface text-ink hover:border-saved/40 hover:bg-saved-soft/50",
               )}
             >
               <Heart
                 className={cn(
-                  "h-3.5 w-3.5",
-                  budgetFilter === "saved" && "fill-current",
+                  "h-4 w-4 shrink-0",
+                  budgetFilter === "saved" ? "fill-current" : "text-saved",
                 )}
+                aria-hidden="true"
               />
-              <span>Tersimpan</span>
+              <span className="hidden sm:inline">Tersimpan</span>
               {savedIds.length > 0 && (
                 <span
                   className={cn(
-                    "ml-0.5 rounded-full px-1.5 py-0.2 text-[10px]",
+                    "inline-flex min-w-[20px] items-center justify-center rounded-full px-1.5 py-0.5 text-[11px] font-bold tabular-nums leading-none",
                     budgetFilter === "saved"
-                      ? "bg-white/25 text-white"
-                      : "bg-rose-100 text-rose-600",
+                      ? "bg-white/20 text-white"
+                      : "bg-saved-soft text-saved",
                   )}
                 >
                   {savedIds.length}
@@ -307,16 +296,40 @@ export default function App() {
             </button>
           </div>
 
-          {/* Category Pills */}
-          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          {/* Row 2: Budget Pills */}
+          <div className="scroll-fade-right no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0 md:[mask-image:none]">
+            {BUDGET_OPTIONS.map((option) => {
+              const active = budgetFilter === option.value;
+              return (
+                <button
+                  key={option.value}
+                  type="button"
+                  onClick={() => setBudgetFilter(option.value)}
+                  aria-pressed={active}
+                  className={cn(
+                    "inline-flex min-h-[38px] shrink-0 items-center rounded-full border px-3.5 text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 motion-safe:active:scale-[0.97]",
+                    active
+                      ? "border-brand bg-brand text-brand-foreground"
+                      : "border-border-warm bg-surface text-ink hover:border-brand/40 hover:bg-surface-subtle",
+                  )}
+                >
+                  {option.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Row 3: Category Pills */}
+          <div className="scroll-fade-right no-scrollbar -mx-4 flex items-center gap-1.5 overflow-x-auto px-4 pb-0.5 sm:mx-0 sm:px-0 md:[mask-image:none]">
             <button
               type="button"
               onClick={() => setCategoryFilter("all")}
+              aria-pressed={categoryFilter === "all"}
               className={cn(
-                "inline-flex min-h-[32px] shrink-0 items-center rounded-lg px-2.5 text-[11px] font-medium transition-colors",
+                "inline-flex min-h-[34px] shrink-0 items-center rounded-full border px-3 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1",
                 categoryFilter === "all"
-                  ? "bg-neutral-900 text-white"
-                  : "bg-white/80 text-neutral-600 ring-1 ring-neutral-200 hover:bg-white",
+                  ? "border-ink bg-ink text-white"
+                  : "border-border-warm bg-surface text-ink-muted hover:border-ink/30 hover:text-ink",
               )}
             >
               Semua Kategori
@@ -328,11 +341,12 @@ export default function App() {
                   key={cat}
                   type="button"
                   onClick={() => setCategoryFilter(cat)}
+                  aria-pressed={active}
                   className={cn(
-                    "inline-flex min-h-[32px] shrink-0 items-center rounded-lg px-2.5 text-[11px] font-medium transition-colors",
+                    "inline-flex min-h-[34px] shrink-0 items-center rounded-full border px-3 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1",
                     active
-                      ? "bg-neutral-900 text-white"
-                      : "bg-white/80 text-neutral-600 ring-1 ring-neutral-200 hover:bg-white",
+                      ? "border-ink bg-ink text-white"
+                      : "border-border-warm bg-surface text-ink-muted hover:border-ink/30 hover:text-ink",
                   )}
                 >
                   {cat}
@@ -340,26 +354,42 @@ export default function App() {
               );
             })}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* Results Count & Sort Bar */}
-        <div className="mt-4 flex items-center justify-between gap-2 text-xs text-muted-foreground">
-          <p>
-            Menampilkan{" "}
-            <span className="font-semibold text-foreground">
-              {filtered.length}
-            </span>{" "}
-            dari {PRODUCTS.length} produk
-          </p>
+      {/* Main Catalog Content */}
+      <main className="mx-auto w-full max-w-5xl px-4 pb-20 pt-5 sm:px-6">
+        {/* Results Count, Inline Reset & Sort Bar */}
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted">
+          <div className="flex items-center gap-2">
+            <p className="tabular-nums">
+              Menampilkan{" "}
+              <span className="font-semibold text-ink">{filtered.length}</span>{" "}
+              dari {PRODUCTS.length} produk
+            </p>
+            {hasActiveFilter && (
+              <button
+                type="button"
+                onClick={resetFilters}
+                className="inline-flex min-h-[32px] items-center gap-1 rounded-full border border-border-warm bg-surface px-2.5 text-[11px] font-medium text-brand transition-colors hover:border-brand/40 hover:bg-brand-soft/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
+              >
+                <RotateCcw className="h-3 w-3" aria-hidden="true" />
+                Reset
+              </button>
+            )}
+          </div>
 
-          <label className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 shadow-2xs ring-1 ring-orange-200/70">
-            <SlidersHorizontal className="h-3.5 w-3.5 text-orange-500" />
+          <label className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-border-warm bg-surface px-3 py-1.5 transition-colors focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/25">
+            <SlidersHorizontal
+              className="h-3.5 w-3.5 text-brand"
+              aria-hidden="true"
+            />
             <span className="sr-only">Urutkan produk</span>
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as SortOption)}
               aria-label="Urutkan produk"
-              className="cursor-pointer bg-transparent text-xs font-medium text-neutral-800 focus:outline-none"
+              className="cursor-pointer bg-transparent text-xs font-medium text-ink focus:outline-none"
             >
               {(Object.keys(SORT_LABELS) as SortOption[]).map((option) => (
                 <option key={option} value={option}>
@@ -370,9 +400,12 @@ export default function App() {
           </label>
         </div>
 
-        {/* Daftar Produk */}
+        {/* Daftar Produk (2-col mobile, 3-col tablet, 4-col desktop) */}
         {filtered.length > 0 ? (
-          <section className="mt-3 grid grid-cols-2 gap-3 md:grid-cols-3">
+          <section
+            aria-label="Daftar produk rekomendasi"
+            className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4"
+          >
             {filtered.map((product) => (
               <ProductCard
                 key={product.id}
@@ -384,16 +417,16 @@ export default function App() {
             ))}
           </section>
         ) : (
-          <div className="mt-12 flex flex-col items-center rounded-2xl bg-white/80 px-6 py-12 text-center ring-1 ring-orange-100">
-            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-orange-100 text-orange-600">
-              <PackageSearch className="h-6 w-6" />
+          <div className="mt-10 flex flex-col items-center rounded-2xl border border-border-warm bg-surface px-6 py-12 text-center">
+            <div className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-soft text-brand">
+              <PackageSearch className="h-6 w-6" aria-hidden="true" />
             </div>
-            <p className="mt-3 text-sm font-semibold text-neutral-800">
+            <p className="mt-3.5 text-sm font-semibold text-ink">
               {budgetFilter === "saved" && savedIds.length === 0
                 ? "Belum ada produk tersimpan"
                 : "Produk tidak ditemukan"}
             </p>
-            <p className="mt-1 max-w-xs text-xs text-muted-foreground">
+            <p className="mt-1 max-w-xs text-xs leading-relaxed text-ink-muted">
               {budgetFilter === "saved" && savedIds.length === 0
                 ? "Ketuk ikon hati pada produk favoritmu untuk menyimpannya di sini."
                 : "Coba ubah kata kunci pencarian, kategori, atau filter budget lainnya."}
@@ -402,9 +435,9 @@ export default function App() {
               <Button
                 type="button"
                 onClick={resetFilters}
-                className="mt-4 min-h-[44px] rounded-full bg-orange-500 px-5 text-xs font-semibold text-white hover:bg-orange-600"
+                className="mt-4 min-h-[44px] rounded-xl bg-brand px-5 text-xs font-semibold text-brand-foreground hover:bg-brand-hover focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
               >
-                <RotateCcw className="mr-1.5 h-3.5 w-3.5" />
+                <RotateCcw className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
                 Reset semua filter
               </Button>
             )}
@@ -412,13 +445,13 @@ export default function App() {
         )}
 
         {/* Footer */}
-        <footer className="mt-12 space-y-1 text-center text-xs text-muted-foreground">
+        <footer className="mt-14 space-y-1 border-t border-border-warm pt-6 text-center text-xs text-ink-muted">
           <p>Link mengandung afiliasi, harga tidak berubah untukmu</p>
           <p>
             © {new Date().getFullYear()} {PROFILE.name}
           </p>
         </footer>
-      </div>
+      </main>
 
       {/* Floating Back to Top */}
       {showBackToTop && (
@@ -426,9 +459,9 @@ export default function App() {
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Kembali ke atas"
-          className="fixed bottom-5 right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-neutral-900/90 text-white shadow-lg backdrop-blur-sm transition hover:bg-neutral-900 active:scale-95"
+          className="fixed bottom-5 right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-ink text-white shadow-[0_8px_20px_-6px_rgba(28,25,23,0.45)] transition-colors hover:bg-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 motion-safe:active:scale-95"
         >
-          <ArrowUp className="h-5 w-5" />
+          <ArrowUp className="h-5 w-5" aria-hidden="true" />
         </button>
       )}
 
@@ -437,12 +470,15 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2 rounded-full bg-neutral-900 px-4 py-2.5 text-xs font-medium text-white shadow-xl"
+          className="fixed bottom-6 left-1/2 z-50 flex -translate-x-1/2 items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-xs font-medium text-white shadow-[0_12px_28px_-8px_rgba(28,25,23,0.45)]"
         >
-          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-400" />
+          <CheckCircle2
+            className="h-4 w-4 shrink-0 text-brand-soft"
+            aria-hidden="true"
+          />
           <span className="whitespace-nowrap">{toastMessage}</span>
         </div>
       )}
-    </main>
+    </div>
   );
 }
