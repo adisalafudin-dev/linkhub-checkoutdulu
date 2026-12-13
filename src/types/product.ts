@@ -6,7 +6,9 @@ export type ProductCategory =
   | "Skincare"
   | "Otomotif"
   | "Kuliner"
-  | "Lainnya";
+  | "Lainnya"
+  | "Kecantikan"
+  | "Semua";
 
 export type Product = {
   id: number;
