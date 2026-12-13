@@ -2,12 +2,12 @@ import type { Product } from "@/types/product";
 
 /* ============================================================
    DATA PRODUK — EDIT DI SINI
-   - id       : mengikuti row_id dari daftar produk
-   - price    : angka (rupiah), kategori badge & tab otomatis dari harga
+- id       : mengikuti row_id dari daftar produk
+- price    : angka (rupiah), kategori badge & tab otomatis dari harga
                 (untuk rentang harga, digunakan harga terendah)
-   - category : opsional (otomatis fallback ke "Lainnya" jika kosong)
-   - image    : URL gambar produk
-   - shopeeUrl: link affiliate Shopee kamu
+- category : opsional (otomatis fallback ke "Lainnya" jika kosong)
+- image    : URL gambar produk
+- shopeeUrl: link affiliate Shopee kamu
    ============================================================ */
 export const PRODUCTS: Product[] = [
   {
@@ -272,5 +272,716 @@ export const PRODUCTS: Product[] = [
       "https://down-id.img.susercontent.com/file/sg-11134201-823oo-mp09zkecok5r7d@resize_w450_nl.webp",
     shopeeUrl:
       "https://shopee.co.id/product/1414571451/24748209954?affiliate_seller_voucher_token=3Yrr9Jdp5hB3vpasnuMxgSTMABubnGnmr36FKMnCJPKps&exp_group=rollout&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAM31JqtUoXAQ6t661YDwbEuEXxXXs0wOWI8zgVC6SnOgWZ6_nwozyqAcOpVBQS7VhSs0jUQRTWFahOt3GxqmNpcGhlcnRleHTEmAAAAAz4Gyy4SuFc14pMUmYbOLHo_WnQE8MKD_jL3hTqhoTjOblqqGND98Knw4wuzZGMvdycwFNJEJQCzjmbH5RTY5csw6FzrfDrWDfk2-oqW3j_Cb0zsviyJgVixy35kX66i6mawpg69pGEgkSiVHfQGY3bzBINl0TkCDm3_upOkAiypz4U5yY5kpv08DQQba3Umj2Kg0wc&lang=id&mmp_pid=an_11358362041&uls_trackid=579u2bs302fn",
+  },
+  {
+    id: 128,
+    name: "Setelan Baju Olahraga Wanita Muslimah One Set Sport Senam GYM Kaos Set Celana Panjang Bahan Combed",
+    price: 370770,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wk-morqvjkf9ma54c@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/2VtqpIgktF",
+  },
+  {
+    id: 129,
+    name: "Atasan Olahraga Wanita Polo Shirt Kerah Ziper Baju Gym Pilates Golep Fitness Tennis Aesthetic Slimfit",
+    price: 47000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztd-msxkjcgj7g1t84.webp",
+    shopeeUrl: "https://s.shopee.co.id/2BH0Ql5dcg",
+  },
+  {
+    id: 130,
+    name: "Celana dalam wanita bahan katun tua berkualitas SIZE Jumbo M L XL 3L 4L",
+    price: 19000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztm-mrdw70i5lx50f5@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/8fUUAk3FjE",
+  },
+  {
+    id: 131,
+    name: "Pembersih Lantai Kuat -Sabun Pel Cair Pembersih Lantai 500ml",
+    price: 37999,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wl-mmq2afwfrm6d8e.webp",
+    shopeeUrl: "https://s.shopee.co.id/8fUUAlBRSl",
+  },
+  {
+    id: 132,
+    name: "Lipstik Batang Color Sensational Creamy Matte",
+    price: 9990,
+    category: "Kecantikan",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wq-mnfo86bq0d1c2a@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/4LLV0vBVXS",
+  },
+  {
+    id: 133,
+    name: "Mukena Katun Dewasa 2in1 Travel Mini Pouch Cantik & Modest dengan Material Micro Premium dan Pouch Mini Senada",
+    price: 64000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-8224s-mk1xwhguazgo99@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/5qAIqqakoQ",
+  },
+  {
+    id: 134,
+    name: "Gehel Snack Mie Lidi Pedas Nikmat 200gr - Makanan Ringan,Cemilan,Jajanan Nostalgia",
+    price: 15200,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7ra0k-mdqv5liwoztkab@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7pvNHILKH5",
+  },
+  {
+    id: 135,
+    name: "DOMPET KOIN KATAK KODOK NARUTO",
+    price: 25199,
+    category: "Anak & Hobi",
+    image:
+      "https://down-id.img.susercontent.com/file/846b9d0f0634c2ad1f36e146a463d9ad@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/8AYEpkosmZ",
+  },
+  {
+    id: 136,
+    name: "Kaos Polos Oversize Hitam Cotton 24s Washed Premium Distro",
+    price: 52999,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134201-81ztk-mw78ot41iarv23.webp",
+    shopeeUrl: "https://s.shopee.co.id/9zzyqsPFp7",
+  },
+  {
+    id: 137,
+    name: "Auleria One Set Motif Bunga London Printing Full Kancing Aktif",
+    price: 160743,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztc-mr8y2co34xzbbb@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/6fjZTLNyvN",
+  },
+  {
+    id: 138,
+    name: "Bianca S-6XL Sleepwear Dress dan Kimono Bisa Jumbo",
+    price: 154000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wq-mlztzw8xvf9ee5@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/60Tsg6e3PP",
+  },
+  {
+    id: 139,
+    name: "Lampu Tidur LED Api Ungun Kartun Dekorasi Kamar",
+    price: 37000,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-82584-mw09lvwp7uo8eb@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7VIgSqPwqZ",
+  },
+  {
+    id: 140,
+    name: "Dress Satin Mini Deep V Silk (Baju Tidur Renda Pita)",
+    price: 25850,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztm-mq8n2f7mmtceb1@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/8fUdqycgVG",
+  },
+  {
+    id: 141,
+    name: "Daster Wanita Motif Aesthetic Korean Style V-Neck",
+    price: 144600,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zti-msrx2cqvsxkwf7@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/gSMKG0KHK",
+  },
+  {
+    id: 142,
+    name: "Laura Sleepwear Jumbo Dress Kimono Set (Black)",
+    price: 197000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rash-m0e7xuwdts9o29@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/6L6j4e0jbh",
+  },
+  {
+    id: 143,
+    name: "HAURA Daster Wanita Motif Gradasi Spandek Rayon (S–XXL)",
+    price: 121989,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztm-mtqua7eirrwg58@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/8fUdpkHPfD",
+  },
+  {
+    id: 144,
+    name: "Lampu Tidur Anak LED Silikon Kelinci (Night Lamp)",
+    price: 16814,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-7rfht-m3czx5g6wxrb2d@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/2BHA2U9gHU",
+  },
+  {
+    id: 145,
+    name: "Home Dress Wanita Korean Style Motif Floral",
+    price: 144600,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztc-msrx2cqvopvk55@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/5VXc0aSb4X",
+  },
+  {
+    id: 146,
+    name: "TES Twist Corn Rasa Jagung BBQ 500gr",
+    price: 39500,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasb-m5czgt5aknoo56@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7pvWmr3LOi",
+  },
+  {
+    id: 147,
+    name: "YSZ Flawless Eraser Foundation Stick Waterproof",
+    price: 24820,
+    category: "Kecantikan",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-8224w-mh8xofp7rmz0ef@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/AAJRZ88L6U",
+  },
+  {
+    id: 148,
+    name: "Cemilan Seblak Campur Mix Pedas (Basreng, Kerupuk, Siomay)",
+    price: 25000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasl-m3dhyk7ywuxs44@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/5qASP97doN",
+  },
+  {
+    id: 149,
+    name: "Sarikaya Pangsit Ekado Abon Ayam Premium (125gr–1kg)",
+    price: 22000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasl-m5ic9mnetbkj8a@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/20xjq5MhvQ",
+  },
+  {
+    id: 150,
+    name: "WHY.LABELLE setelan baju tidur piyama katun Jepang dan katun Premium",
+    price: 81600,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134201-81ztg-mteyy3ku2akle8@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/5VXc0V0qkl",
+  },
+  {
+    id: 151,
+    name: "Bonita Long Dress Dres Wanita Import",
+    price: 159800,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134201-23030-4tp5267cw5nv78@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/40ioDjJPIh",
+  },
+  {
+    id: 152,
+    name: "Mie Porang Shirataki DIETMEAL rasa Buldak",
+    price: 9950,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134275-8259z-mv2oskkv20w3dc@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/2gDQdGlZbD",
+  },
+  {
+    id: 153,
+    name: "Teh Celup Herbal Praktis JSR Liver Detox Hati Daun Sukun Seledri Jahe Terlaris",
+    price: 66000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134201-81ztk-mufedupmb9qb71.webp",
+    shopeeUrl: "https://s.shopee.co.id/907UAtjrhC",
+  },
+  {
+    id: 154,
+    name: "Baju Stelan Setelan Pakaian Atasan Gamis Gmis Dress",
+    price: 122300,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/5eac69495b110310caafc678dc09045e@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/30qH1rG7HX",
+  },
+  {
+    id: 155,
+    name: "PROMO PAKET 4 SAMBAL HEMAT NIKMAT LENGKAP - SAMBEL MAKBE",
+    price: 118564,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zto-mudo5eng1k3p3d@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7pvWmjAyY3",
+  },
+  {
+    id: 156,
+    name: "Wallpaper Dinding Motif Kayu Elegant Sale 8M",
+    price: 37960,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-8224v-mgm0m1whk0eg4e@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/70MPnBMWgz",
+  },
+  {
+    id: 157,
+    name: "STALKER - Jacket Tracktop Suit Tracksuit Garage Division Black",
+    price: 165000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-7qvfy-liqzkbpy1asqf5@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/AAJRYzU7kc",
+  },
+  {
+    id: 158,
+    name: "KERIPIK USUS AYAM GORENG 125gr / 250gr / 500gr / 1 Kg",
+    price: 19500,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasc-m5e60xyfc9ns5d@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/6q2zaqq16g",
+  },
+  {
+    id: 159,
+    name: "paket hemat pempek kulit isi 40pcx/cuka 1 botol ikan khas palembang",
+    price: 79800,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wt-mp3w1ytr03d72b@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/5VXc0O2vBE",
+  },
+  {
+    id: 160,
+    name: "Teh Celup Seduhan Alami JSR Asam Urat Nyeri Sendi Jahe Seledri",
+    price: 66000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zte-mtxap4ohu3uo1a@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/8po3yV3poD",
+  },
+  {
+    id: 161,
+    name: "ALUNA MAXI Dress Muslim Muslimah Baju Bju Lebaran",
+    price: 150000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134201-23030-wuytcx3fv5nv63.webp",
+    shopeeUrl: "https://s.shopee.co.id/1gKtRJsPiN",
+  },
+  {
+    id: 162,
+    name: "Stalker - Tracksuit jacket pria tracktop casual parasut waterprof original keren stalker",
+    price: 370000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7qul3-liv50uirgbpzc9.webp",
+    shopeeUrl: "https://s.shopee.co.id/4fyV0oqg4Y",
+  },
+  {
+    id: 163,
+    name: "Nura Dress Baju Bju Gamis Terbaru",
+    price: 167500,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7r98t-lss773jf69jt4a@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9fNAxzlFLc",
+  },
+  {
+    id: 164,
+    name: "SQUISHY BUN DUMPLING IMUT RANDOM",
+    price: 35000,
+    category: "Anak & Hobi",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zte-mra7dzh47abpf3@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/70MPn5H2qA",
+  },
+  {
+    id: 165,
+    name: "Stalker Jacket Coach - Keep Riding",
+    price: 146000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7r98r-ln2fqei3bjm4f4@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/2Vu0Qnksvq",
+  },
+  {
+    id: 166,
+    name: "Gaun Panjang Coklat Wanita Gamis Terbaru Kekinian",
+    price: 95300,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-824ib-mpingeq3j4ek3f@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/3g5xovqXZO",
+  },
+  {
+    id: 167,
+    name: "KERUPUK KULIT SAPI SPESIAL",
+    price: 28500,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasg-m5pgt3d3ejvaaf@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/1gKtRFGMad",
+  },
+  {
+    id: 168,
+    name: "Gamis Abaya Turkey",
+    price: 250000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7qul0-lf4ig9c8m3b185@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9pgbAELpSv",
+  },
+  {
+    id: 169,
+    name: "paket hemat pempek ikan campur isi 100pcx/cuka kental 1 botol kota palembang",
+    price: 139000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822ws-mp3v0ait0um9a8@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/40ioDUXzUM",
+  },
+  {
+    id: 170,
+    name: "Stalker Jacket Coach - Make Money Hitam",
+    price: 150000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/f88ec286820bac4151f17d2d9a7d2fff@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9KkKZHO3lN",
+  },
+  {
+    id: 171,
+    name: "Seduhan Kering Asli JSR Ginjal Batu Ginjal Jahe Daun Sukun Seledri Herbal Asli",
+    price: 99000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztc-mrwiygeqy0at84@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/2LaaEOxdUw",
+  },
+  {
+    id: 172,
+    name: "Sambal Cumi Cabe Ijo 120g Makbe - Sambal Cumi Asin Pedas Homemade Siap Makan - Cumi Cabai Hijau Gurih",
+    price: 27948,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wl-mnrcv2b428li9c@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/4fyV0ftYal",
+  },
+  {
+    id: 173,
+    name: "Mie Porang Dietmeal rasa Goreng",
+    price: 8950,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zth-mv2kyalp9erpab@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7KzGBZ1L5v",
+  },
+  {
+    id: 174,
+    name: "GAMIS KONDANGAN I ABAYA I VIRAL MAHREEN ABAYA TURKEY VIRAL TERBARU 2025 BAHAN CERUTY BABYDOLL",
+    price: 80000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-825bc-mrbwmgbc8c936b@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/1Li32Vgvoa",
+  },
+  {
+    id: 175,
+    name: "Laura Maxi Dress",
+    price: 120000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/f4b99b564eb804188f2707a579124722@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/5LEBnqjZKn",
+  },
+  {
+    id: 176,
+    name: "Tas totebag wanita tas bahu wanita tas kuliah",
+    price: 104990,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/eacdc8d7bce3853900c04c13dff94c3c@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9KkKZBlNjg",
+  },
+  {
+    id: 177,
+    name: "jaket pria mantel tebal long coat terbaru",
+    price: 155000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-823r6-mp6hx1uo1xj56b@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/3qPO143uAq",
+  },
+  {
+    id: 178,
+    name: "TAS BAHU WANITA CHARSEN N KEIT SIMPLE MOTIF POLOS TAS WANITA IMPORT#142",
+    price: 76000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/0eb606be23f204bd039bf9eb5078273f@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/gSMFDWeGW",
+  },
+  {
+    id: 179,
+    name: "Gamis Kondangan l Celline Volume 2 l Seragaman",
+    price: 145000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-8227p-mhgbmhz35sso91@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9AQuIR52iA",
+  },
+  {
+    id: 180,
+    name: "Tas bahu wanita zar4 shoulder bag wanita style simple",
+    price: 85000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rbk8-mab28llp4y2o7b.webp",
+    shopeeUrl: "https://s.shopee.co.id/8fUdhVPDx2",
+  },
+  {
+    id: 181,
+    name: "Cuanki CUAN-Q Ramen Bundling 5 biji BPOM",
+    price: 55000,
+    category: "Kuliner",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wt-mlexghoedpfo3f@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/4B2ELDtXu5",
+  },
+  {
+    id: 182,
+    name: "GAMIS KONDANGAN I GAMIS VIRAL Gamis Terbaru Elegan Mewah Nadhira Dress Bahan Ceruty",
+    price: 80000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztl-mecpnfrma4n4c9@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/6AnIitDyIp",
+  },
+  {
+    id: 183,
+    name: "Teko Listrik Kettle Elektrik Pemanas Air Termos Air Panas BMW 2Liter 400W Stainles SUS 304 FoodGrade",
+    price: 77616,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-7req0-mdvab24x9kgt5d@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/3qPNwanemT",
+  },
+  {
+    id: 184,
+    name: "iPhone 12 PROMAX 128GB/256GB GOOD CONDITION LIKE NEW BERGARANSI",
+    price: 5400000,
+    category: "Gadget",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7ra0t-mcn9hdfr1y54f6@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/3g5xkHJHrp",
+  },
+  {
+    id: 185,
+    name: "NEWBIE Jacket Hoodie Pria Aestetic Sweater Oversize COD Switer Cowo/Cewe Terlaris Dan Terbaru Gambar Wanpis Hodie Original",
+    price: 69290,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/001c8220c367f09d3c71d94715893ec5@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7VIgJJMd06",
+  },
+  {
+    id: 186,
+    name: "Sepatu Snekaers Import Pria Wanita 38-44 Sepatu Running Pria Wanita 38-44 Sepatu Formal Pria Wanita 38-44",
+    price: 84500,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasl-m36b1ae93k6mda@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9pgb5adea6",
+  },
+  {
+    id: 187,
+    name: "Limited - Tas Selempang Wanita 8283 Sling Bag Parasut",
+    price: 120000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztp-meb8g7ecpcljd3@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/6L6iv9A9KY",
+  },
+  {
+    id: 188,
+    name: "Kaos T Pita Renda Mewah 100% Katun Hitam, Oversize Gaya Fashion Wanita",
+    price: 50000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-82252-mi2sa70esge828.webp",
+    shopeeUrl: "https://s.shopee.co.id/8VBDV6WL20",
+  },
+  {
+    id: 189,
+    name: "Safety Boots Original Leather Odon Cibaduyut Premium Sepatu Pria Casual Hitam Coklat Fashion Premium",
+    price: 495000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-822wr-mpepxwwyrwn5c5@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/7VIgJCBQo2",
+  },
+  {
+    id: 190,
+    name: "IwIeIaIrI Tas Selempang Wanita Tas Anyaman Bahu Shoulder Women Bag Retro Eropa Minimalis Kepribadian",
+    price: 68900,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7ras9-m3yjj2fqlb7gb7@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9V3kGSjOkh",
+  },
+  {
+    id: 191,
+    name: "JAKET GUNUNG TEBAL LEMBUT/JAKET ANTI AIR PRIA WANITA",
+    price: 145999,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7r98r-ln6x0az4u4qefe@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/50bKuB9Who",
+  },
+  {
+    id: 192,
+    name: "Oldiac Uniqeve - Sepatu Lari Pria Dewasa Running Sport Olahraga",
+    price: 170397,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zte-mt9dddgjjcax74@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/4Vf4JEuzXS",
+  },
+  {
+    id: 193,
+    name: "VENVE - AstroGlitch Putih Ice Blue Sepatu Running & Jogging Pria Wanita | Ringan dan Nyaman",
+    price: 184320,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-8224x-mkchbhrz89aab2@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/BW59G3uwH",
+  },
+  {
+    id: 194,
+    name: "Kaos Pria Wanita Converse All Star Logo - Kaos Oblong Polos Premium Cotton - T-shirt Casual Trendy",
+    price: 48000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-825zx-mlg4u8erpcsj63@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/1W1Sjh7Z0r",
+  },
+  {
+    id: 195,
+    name: "Sepatu pria 100% kulit sapi, serbaguna, bergaya tren, sepatu bisnis, sepatu untuk bapak, sepatu santai",
+    price: 400000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rasf-m650cid7a3cy47.webp",
+    shopeeUrl: "https://s.shopee.co.id/3LT6v2Vz58",
+  },
+  {
+    id: 196,
+    name: "DIFEN Tas Bahu Wanita tas wanita import wanita Tas Underarm Bag shoulder bag womenbag tas tali tas wanita kasual rapi tas wanita",
+    price: 115793,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81zto-mqx3ht98l9mp88.webp",
+    shopeeUrl: "https://s.shopee.co.id/5AukF8TQco",
+  },
+  {
+    id: 197,
+    name: "Kaos Pria Detective Conan-KATUN 100% PREMIUM! FREE ONGKIR Model JAPAN STYLE Kirim LANGSUNG",
+    price: 50000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-8259n-mgdaeg0fv1fs94.webp",
+    shopeeUrl: "https://s.shopee.co.id/6L6hWoKC2b",
+  },
+  {
+    id: 198,
+    name: "POLO FELIX - Tas Ransel Sekolah Wanita Tas Sekolah Pria Tas Laptop Kantor Tas Kerja",
+    price: 198900,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-82251-mh76pfy4ke17db@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/LpUNlePih",
+  },
+  {
+    id: 199,
+    name: "Kaos One Piece Luffy Pria - Katun Premium Oversize Nyaman GRATIS ONGKIR Stok Siap Kirim",
+    price: 50000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-821fo-mgrpvjs22mfc79@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/gSKmLyAEP",
+  },
+  {
+    id: 200,
+    name: "Kaos Polo Shirt Pria, CR0 Hitam Lengan Pendek Q.Bee",
+    price: 116000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7ra0i-mdqa371krjh488@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/70MODLMIVw",
+  },
+  {
+    id: 201,
+    name: "Botol Tumbler dengan Pemanas Air Electric Portable Panas Cepat 450 ml Portabel",
+    price: 275000,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztl-me6sio1vur5tca@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/BW3ujNgMt",
+  },
+  {
+    id: 202,
+    name: "Kaos Katun Lengan Pendek Distro Amerika Terbaru 2026 | Sama Model Mall | Atasan Street Style Serbaguna Pria Wanita",
+    price: 45000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-8224s-mjz0ugi59mo7f5@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/2LaYUh2mBv",
+  },
+  {
+    id: 203,
+    name: "Kaos Oversize Pria | Atasan Santai Pria Lengan Pendek | Kaos Pria Kekinian Desain Asli 100% Original",
+    price: 45000,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-81ztn-mf2bgz17nll971@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/8AYLROOCpS",
+  },
+  {
+    id: 204,
+    name: "Javish tumbler double wall 40oz premium stainless steel / botol minum portable teh kopi fitness vacuum insulation thermos",
+    price: 156250,
+    category: "Rumah Tangga",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134207-7rbke-m7ga4vlk1ii4ca@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/9AQsdCRKD3",
+  },
+  {
+    id: 205,
+    name: "Eau De Parfume - KOKE \"BLACK COFFEE\"",
+    price: 100000,
+    category: "Kecantikan",
+    image:
+      "https://down-id.img.susercontent.com/file/id-11134201-7r98p-lqn5mzi59c0u1e@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/1CcwXMiiB",
+  },
+  {
+    id: 206,
+    name: "kemeja Koko kemko embos original terbaru baju muslim pria terbaru",
+    price: 74800,
+    category: "Fashion",
+    image:
+      "https://down-id.img.susercontent.com/file/sg-11134201-8258p-mtjlu0mo38xt7c@resize_w450_nl.webp",
+    shopeeUrl: "https://s.shopee.co.id/3LT4ueIxWR",
   },
 ];
